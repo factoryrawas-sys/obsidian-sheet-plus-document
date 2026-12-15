@@ -1,3 +1,8 @@
+
+
+https://github.com/user-attachments/assets/04a9a2aa-8d51-4340-8535-56b2729d1b32
+
+<img width="1206" height="2622" alt="IMG_0528" src="https://github.com/user-attachments/assets/90180d6d-351b-401f-9fce-52fc1587c5d7" />
 ---
 title: Purchase Activation Code
 permalink: /price/activate/en
